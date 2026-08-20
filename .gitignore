@@ -1,0 +1,24 @@
+# API Secrets & Configurations
+.env
+
+# Local Context RAG Data
+people.json
+school_data.json
+
+# Audio Outputs & Caches
+*.mp3
+*.wav
+
+# Python Environment & Caches
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.egs/
+
+# System Files
+.DS_Store
+Thumbs.db
