@@ -1,12 +1,8 @@
-# Ollama probing and failovers
+# Suppress stderr logs and audio setup
 import os
 import sys
 
-def check_local_ollama():
-    # Detect downloaded models on local host
-    pass
-
-def query_primary_llm(prompt):
+class SuppressStderr:
     pass
 
 def main():
