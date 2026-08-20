@@ -1,9 +1,12 @@
-# Multi-provider routing support
+# Ollama probing and failovers
 import os
 import sys
 
+def check_local_ollama():
+    # Detect downloaded models on local host
+    pass
+
 def query_primary_llm(prompt):
-    # Support Hackclub, Gemini, Anthropic
     pass
 
 def main():
