@@ -1,0 +1,6 @@
+edge-tts
+pydub
+requests
+SpeechRecognition
+pyaudio
+python-dotenv
