@@ -1,8 +1,9 @@
-# Suppress stderr logs and audio setup
+# RAG for school archive
 import os
 import sys
 
-class SuppressStderr:
+def get_relevant_context(prompt):
+    # School data JSON lookup
     pass
 
 def main():
