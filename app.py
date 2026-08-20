@@ -1,13 +1,13 @@
-# RAG for school archive
+# RAG for school staff and students
 import os
 import sys
 
-def get_relevant_context(prompt):
-    # School data JSON lookup
+def get_relevant_people_context(prompt):
+    # People data JSON lookup
     pass
 
 def main():
-    print("Maveli Assistant Initializing...")
+    pass
 
 if __name__ == "__main__":
     main()
