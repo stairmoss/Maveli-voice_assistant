@@ -1,0 +1,10 @@
+#!/bin/bash
+# Get the directory of this script, resolving any symlinks
+SCRIPT_PATH="$(readlink -f "${BASH_SOURCE[0]}")"
+DIR="$( cd "$( dirname "$SCRIPT_PATH" )" &> /dev/null && pwd )"
+
+# Activate the virtual environment
+source "$DIR/venv/bin/activate"
+
+# Run the application
+python3 "$DIR/app.py" "$@"
